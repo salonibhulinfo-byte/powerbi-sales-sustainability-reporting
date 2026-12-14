@@ -1,0 +1,6 @@
+Total Sales = SUM(fact_sales[sales_gbp])
+Gross Margin % = DIVIDE(SUM(fact_sales[gross_profit_gbp]),[Total Sales])
+Waste % = DIVIDE(SUM(fact_sales[waste_units]),SUM(fact_sales[units_sold]))
+Estimated CO2e kg = SUM(fact_sales[estimated_co2e_kg]) -- illustrative factors only
+CO2e per £ Sales = DIVIDE([Estimated CO2e kg],[Total Sales])
+Packaging kg = SUM(fact_sales[packaging_kg])
